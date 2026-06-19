@@ -1,0 +1,204 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: #91b5f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+  }
+  
+  .container {
+    background: #6399fd;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 450px;
+    text-align: center;
+    position: relative;
+  }
+  
+  h1 {
+    color: #fff8f0;
+    margin-bottom: 20px;
+  }
+  
+  input {
+    width: 65%;
+    padding: 10px;
+    border: 2px solid #4d82e4;
+    border-radius: 8px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+  }
+  
+  button {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: #4d82e4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s ease;
+    
+  }
+  
+  button:hover {
+    background: #0049cf;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff0f5;
+    border: 1px solid #ffb6c1;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    transition: all 0.3s;
+  }
+  
+  li.done {
+    text-decoration: line-through;
+    background-color: #d8bfd8;
+    color: #555;
+  }
+  
+  .removeBtn {
+    background: #ff4444;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  #cat-img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1rem;
+    border-radius: 12px; 
+    transition: all 0.3s ease-in-out;
+  }
+  
+  #removeAllBtn {
+    background: #dc3545;
+  }
+  
+  #removeAllBtn:hover {
+    background: #c82333;
+  }
+
+  #addBtn, #removeAllBtn, #toggleDarkMode{
+    padding: 10px 14px;
+    margin-top: 5px;
+  }
+
+  #toggleDarkMode{
+    margin-bottom: 10px;
+  }
+
+  body.dark {
+    background: #1e1e1e;
+  }
+  
+  body.dark .container {
+    background: #2c2c2c;
+    color: #fff;
+  }
+  
+  body.dark input {
+    background: #444;
+    color: #fff;
+    border: 2px solid #666;
+  }
+  
+  body.dark button {
+    background: #555;
+    color: #fff;
+  }
+  
+  body.dark button:hover {
+    background: #777;
+  }
+  
+  body.dark li {
+    background: #333;
+    color: #eee;
+    border: 1px solid #555;
+  }
+  
+  body.dark li.done {
+    color: #aaa;
+    background: #444;
+  }
+  
+  body.dark .removeBtn {
+    background: #b22222;
+  }
+
+body,
+.container,
+input,
+button,
+li {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff0f5;
+    border: 1px solid #ffb6c1;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+  
+  .taskLeft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  /* Checkbox styling */
+  .taskCheckbox {
+    transform: scale(1.2);
+    cursor: pointer;
+  }
+  
+  /* Task message */
+  .taskText {
+    font-size: 16px;
+  }
+  
+  /* Marked done */
+  li.done {
+    background-color: #dcdcdc;
+  }
+  
+  li.done .taskText {
+    text-decoration: line-through;
+    color: #888;
+  }
+  
+  /* Remove button */
+  .removeBtn {
+    background: #ff4444;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 10px;
+  }
+  
